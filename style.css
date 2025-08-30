@@ -1,0 +1,49 @@
+/* This is a simple CSS file */
+
+body {
+
+    background-color: #f0f8ff;
+
+    font-family: Arial, sans-serif;
+
+    text-align: center;
+
+    padding: 50px;
+
+}
+
+h1 {
+
+    color: #333399;
+
+}
+
+p {
+
+    color: #555555;
+
+    font-size: 18px;
+
+}
+
+button {
+
+    background-color: #4CAF50;
+
+    color: white;
+
+    padding: 10px 20px;
+
+    border: none;
+
+    border-radius: 5px;
+
+    cursor: pointer;
+
+}
+
+button:hover {
+
+    background-color: #45a049;
+
+}
